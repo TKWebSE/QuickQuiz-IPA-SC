@@ -1,5 +1,7 @@
 # QuickQuiz-IPA-SC | 情報処理安全確保支援士試験（SC）
 
+<img src="mascot/hoshiguga/assets/icon.png" width="88" alt="情報処理安全確保支援士試験（SC） のアプリアイコン">
+
 **1アプリにつき1資格**。Quick Quizの共通雛形から派生した、分野別・苦手問題の反復学習用オフラインクイズです。
 
 ## 概要と教材範囲
@@ -35,9 +37,15 @@
 
 ## 実際の画面（この資格版の起動確認）
 
-| PCホーム | スマートフォン問題 | 解説 | 成績 |
-| --- | --- | --- | --- |
-| ![PCホーム](docs/screens-current/home-1280.png) | ![問題](docs/screens-current/question-360.png) | ![解説](docs/screens-current/feedback-360.png) | ![成績](docs/screens-current/result-360.png) |
+ホームの資格名、ブラウザのタブ、ホーム画面追加用の画像、Android の標準ランチャーアイコンに同じ PNG を使用します。Android は次のビルドで反映されます。
+
+| PCホーム | スマートフォンホーム |
+| --- | --- |
+| ![情報処理安全確保支援士試験（SC） のPCホーム](docs/screens-current/home-1280.png) | ![情報処理安全確保支援士試験（SC） のスマートフォンホーム](docs/screens-current/home-360.png) |
+
+| スマートフォン問題 | 解説 | 成績 |
+| --- | --- | --- |
+| ![問題](docs/screens-current/question-360.png) | ![解説](docs/screens-current/feedback-360.png) | ![成績](docs/screens-current/result-360.png) |
 
 ## 利用方法
 
